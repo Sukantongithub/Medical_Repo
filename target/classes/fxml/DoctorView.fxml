@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.control.ScrollPane?>
+
+<BorderPane prefHeight="850.0" prefWidth="1280.0" styleClass="dashboard-shell" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hospital.hrms.controller.DoctorController">
+    <top>
+        <HBox alignment="CENTER_LEFT" spacing="12.0" styleClass="top-bar">
+            <padding><Insets bottom="18.0" left="28.0" right="28.0" top="18.0" /></padding>
+            <VBox spacing="2.0">
+                <Label text="Doctor Management" styleClass="app-title" />
+                <Label text="Maintain doctor profiles, specialization, and availability." styleClass="app-subtitle" />
+            </VBox>
+            <Region HBox.hgrow="ALWAYS" />
+            <Button text="Refresh" onAction="#handleRefresh" styleClass="secondary-button" />
+            <Button text="Back" onAction="#handleBackToDashboard" styleClass="secondary-button" />
+        </HBox>
+    </top>
+    <center>
+        <ScrollPane fitToWidth="true" fitToHeight="true" pannable="false" styleClass="center-scroll">
+            <content>
+                <SplitPane dividerPositions="0.43">
+                    <items>
+                        <VBox spacing="12.0" styleClass="panel-card" prefWidth="560.0" minWidth="380.0">
+                            <padding><Insets bottom="24.0" left="24.0" right="24.0" top="24.0" /></padding>
+                            <Label text="Doctor Form" styleClass="panel-title" />
+                            <TextField fx:id="searchField" promptText="Search by code, name, specialization, or phone" maxWidth="Infinity" />
+                            <HBox spacing="8.0">
+                                <Button text="Search" onAction="#handleSearch" styleClass="secondary-button" />
+                                <Button text="Clear" onAction="#handleClear" styleClass="secondary-button" />
+                            </HBox>
+                            <TextField fx:id="doctorIdField" editable="false" promptText="Selected doctor id" maxWidth="Infinity" />
+                            <TextField fx:id="doctorCodeField" promptText="Doctor code" maxWidth="Infinity" />
+                            <TextField fx:id="fullNameField" promptText="Full name" maxWidth="Infinity" />
+                            <TextField fx:id="specializationField" promptText="Specialization" maxWidth="Infinity" />
+                            <TextField fx:id="phoneField" promptText="Phone" maxWidth="Infinity" />
+                            <TextField fx:id="emailField" promptText="Email" maxWidth="Infinity" />
+                            <TextArea fx:id="availabilityArea" promptText="Availability" prefRowCount="6" maxWidth="Infinity" />
+                            <TextField fx:id="consultationFeeField" promptText="Consultation fee" maxWidth="Infinity" />
+                            <CheckBox fx:id="activeCheckBox" text="Active" selected="true" />
+                            <HBox spacing="10.0">
+                                <Button text="Save" onAction="#handleSave" styleClass="primary-button" />
+                                <Button text="Deactivate" onAction="#handleDeactivate" styleClass="danger-button" />
+                            </HBox>
+                        </VBox>
+                        <VBox spacing="12.0" styleClass="panel-card" VBox.vgrow="ALWAYS" HBox.hgrow="ALWAYS">
+                            <Label text="Doctors" styleClass="panel-title" />
+                            <TableView fx:id="doctorTableView" VBox.vgrow="ALWAYS" onMouseClicked="#handleDoctorSelection">
+                                <columns>
+                                    <TableColumn fx:id="codeColumn" text="Code" prefWidth="120.0" />
+                                    <TableColumn fx:id="nameColumn" text="Name" prefWidth="180.0" />
+                                    <TableColumn fx:id="specializationColumn" text="Specialization" prefWidth="150.0" />
+                                    <TableColumn fx:id="phoneColumn" text="Phone" prefWidth="120.0" />
+                                    <TableColumn fx:id="feeColumn" text="Fee" prefWidth="100.0" />
+                                    <TableColumn fx:id="activeColumn" text="Active" prefWidth="90.0" />
+                                </columns>
+                            </TableView>
+                        </VBox>
+                    </items>
+                </SplitPane>
+            </content>
+        </ScrollPane>
+    </center>
+</BorderPane>

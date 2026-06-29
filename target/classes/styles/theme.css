@@ -1,0 +1,230 @@
+.root-shell, .dashboard-shell {
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    -fx-font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+    background-color: linear-gradient(to bottom right, #eef4ff, #f7fafc);
+    -fx-background-color: linear-gradient(to bottom right, #eef4ff, #f7fafc);
+}
+
+.hero-panel {
+    background-color: linear-gradient(to bottom right, #103f63, #0d5c78);
+    -fx-background-color: linear-gradient(to bottom right, #103f63, #0d5c78);
+    padding: 40;
+    -fx-background-radius: 28;
+    -fx-padding: 40;
+}
+
+.hero-title {
+    font-size: 30px;
+    font-weight: 800;
+    -fx-text-fill: white;
+    -fx-font-size: 30px;
+    -fx-font-weight: 800;
+}
+
+.hero-subtitle {
+    font-size: 17px;
+    -fx-text-fill: #d9f0ff;
+    -fx-font-size: 17px;
+}
+
+.hero-caption, .helper-text {
+    font-size: 13px;
+    -fx-text-fill: #c8d8e8;
+    -fx-font-size: 13px;
+}
+
+.login-card, .stat-card, .panel-card {
+    background-color: rgba(255, 255, 255, 0.94);
+    -fx-background-color: rgba(255, 255, 255, 0.94);
+    -fx-background-radius: 24;
+    -fx-effect: dropshadow(gaussian, rgba(15, 23, 42, 0.12), 22, 0.08, 0, 6);
+}
+
+.login-card {
+    -fx-pref-width: 420;
+}
+
+.section-title, .panel-title, .sidebar-title {
+    font-size: 22px;
+    font-weight: 800;
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 22px;
+    -fx-font-weight: 800;
+}
+
+.app-title {
+    font-size: 24px;
+    font-weight: 800;
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 24px;
+    -fx-font-weight: 800;
+}
+
+.app-subtitle {
+    font-size: 13px;
+    -fx-text-fill: #64748b;
+    -fx-font-size: 13px;
+}
+
+.sidebar {
+    background-color: linear-gradient(to bottom, #0b2d42, #123b52);
+    -fx-background-color: linear-gradient(to bottom, #0b2d42, #123b52);
+}
+
+.sidebar-title {
+    font-size: 20px;
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+}
+
+.nav-grid {
+    -fx-background-color: transparent;
+}
+
+.nav-toolbar {
+    -fx-alignment: center-left;
+}
+
+.nav-tile {
+    background-color: rgba(29, 78, 216, 0.95);
+    -fx-background-color: rgba(29, 78, 216, 0.95);
+    -fx-background-radius: 16;
+    -fx-text-fill: white;
+    -fx-font-weight: 700;
+    -fx-font-size: 13px;
+    -fx-alignment: center;
+    -fx-wrap-text: true;
+    -fx-text-alignment: center;
+    -fx-pref-width: 112;
+    -fx-pref-height: 60;
+}
+
+.nav-chip {
+    background-color: rgba(15, 118, 110, 0.12);
+    -fx-background-color: rgba(15, 118, 110, 0.12);
+    -fx-background-radius: 999;
+    -fx-text-fill: #0f766e;
+    -fx-font-size: 12px;
+    -fx-font-weight: 700;
+    -fx-padding: 8 14 8 14;
+}
+
+.nav-chip:hover {
+    background-color: rgba(15, 118, 110, 0.18);
+    -fx-background-color: rgba(15, 118, 110, 0.18);
+}
+
+.nav-tile:hover {
+    background-color: rgba(37, 99, 235, 1);
+    -fx-background-color: rgba(37, 99, 235, 1);
+}
+
+.sidebar-item {
+    font-size: 14px;
+    padding: 10 14 10 14;
+    -fx-text-fill: #dbeafe;
+    -fx-font-size: 14px;
+    -fx-padding: 10 14 10 14;
+    -fx-background-radius: 14;
+}
+
+.sidebar-item:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+}
+
+.content-area {
+    background-color: transparent;
+    -fx-background-color: transparent;
+}
+
+.stat-card {
+    padding: 20;
+    min-width: 220;
+    -fx-padding: 20;
+    -fx-min-width: 220;
+    -fx-pref-height: 120;
+}
+
+.stat-label {
+    font-size: 13px;
+    font-weight: 600;
+    -fx-text-fill: #64748b;
+    -fx-font-size: 13px;
+    -fx-font-weight: 600;
+}
+
+.stat-value {
+    font-size: 28px;
+    font-weight: 800;
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 28px;
+    -fx-font-weight: 800;
+}
+
+.panel-card {
+    padding: 18;
+    -fx-padding: 18;
+    -fx-pref-width: 0;
+}
+
+.text-field, .password-field {
+    border-radius: 14;
+    border-color: #cbd5e1;
+    border-width: 1;
+    padding: 12 14 12 14;
+    -fx-background-radius: 14;
+    -fx-border-radius: 14;
+    -fx-background-insets: 0;
+    -fx-border-color: #cbd5e1;
+    -fx-border-width: 1;
+    -fx-padding: 12 14 12 14;
+}
+
+.primary-button, .secondary-button, .danger-button {
+    font-weight: 700;
+    padding: 12 18 12 18;
+    -fx-background-radius: 14;
+    -fx-font-weight: 700;
+    -fx-text-fill: white;
+    -fx-padding: 12 18 12 18;
+}
+
+.primary-button {
+    background-color: linear-gradient(to right, #0f766e, #0ea5e9);
+    -fx-background-color: linear-gradient(to right, #0f766e, #0ea5e9);
+}
+
+.secondary-button {
+    background-color: #1d4ed8;
+    -fx-background-color: #1d4ed8;
+}
+
+.danger-button {
+    background-color: #b91c1c;
+    -fx-background-color: #b91c1c;
+}
+
+.top-bar {
+    background-color: rgba(255, 255, 255, 0.82);
+    border-color: rgba(148, 163, 184, 0.25);
+    border-width: 0 0 1 0;
+    -fx-background-color: rgba(255, 255, 255, 0.82);
+    -fx-border-color: rgba(148, 163, 184, 0.25);
+    -fx-border-width: 0 0 1 0;
+}
+
+.top-bar .secondary-button,
+.top-bar .danger-button {
+    -fx-padding: 10 14 10 14;
+    -fx-font-size: 12px;
+}
+
+.list-view {
+    border-radius: 16;
+    border-color: #e2e8f0;
+    -fx-background-insets: 0;
+    -fx-background-radius: 16;
+    -fx-border-radius: 16;
+    -fx-border-color: #e2e8f0;
+}
