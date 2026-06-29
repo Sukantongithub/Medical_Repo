@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hospital Resource Management System
 
 LAN-ready, low-cost hospital desktop application built with Java 25, JavaFX, JDBC, SQLite, MySQL, and JasperReports.
@@ -81,3 +82,6 @@ This design keeps annual infra cost low by using:
 - SQLite for single PC deployments
 - One small MySQL host for shared LAN deployments
 - No cloud dependency
+=======
+# Medical_Repo
+>>>>>>> c1d4a0f0d92a86ee06872838e5f90c0fe3c8bcf8
